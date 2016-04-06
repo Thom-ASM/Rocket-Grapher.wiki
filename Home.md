@@ -1,3 +1,8 @@
+As this is only a prototype it does not represent what I am going to actually do for my year 13 project, this was only an excuse to mess about with Tkinter and Matplotlib
+
+***
+
+
 Here is what the program looks like
 I am not a UI designer so get off my back about how s**t it looks
 
