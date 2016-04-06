@@ -1,6 +1,7 @@
 As this is only a prototype it does not represent what I am going to actually do for my year 13 project, this was only an excuse to mess about with Tkinter and Matplotlib. If I do end up doing something like this for my project it will most likely be in C/C++ and this is what it will include:
 * Real time rendering of the graph
   -sdfsdf
+
 * something
 
 ***
