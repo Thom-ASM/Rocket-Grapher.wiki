@@ -1,5 +1,5 @@
-This was only an excuse to mess about with Tkinter and Matplotlib.Things I might add in the future:
-* Real time rendering of the graph
+This was only an excuse to mess about with Tkinter and Matplotlib. Things I might add in the future:
+* Graph animation
 * Multiple stages (like rockets)
 * Complex physics
 * Saving previous launches to a database where you will be able to retrieve them again
@@ -7,7 +7,7 @@ This was only an excuse to mess about with Tkinter and Matplotlib.Things I might
 ***
 
 
-Here is what the program looks like
+Here is some examples of what the program looks like
 
 (I am not a UI designer so get off my back about how s**t it looks)
 
