@@ -1,4 +1,4 @@
-As this is only a prototype it does not represent what I am going to actually do for my year 13 project, this was only an excuse to mess about with Tkinter and Matplotlib.Things I might add in the future:
+This was only an excuse to mess about with Tkinter and Matplotlib.Things I might add in the future:
 * Real time rendering of the graph
 * Multiple stages (like rockets)
 * Complex physics
