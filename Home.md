@@ -1,9 +1,6 @@
 This was only an excuse to mess about with Tkinter and Matplotlib. Things I might add in the future:
-* Graph animation
 * Multiple stages (like rockets)
 * Complex physics
-* Saving previous launches to a database where you will be able to retrieve them again
-
 ***
 
 
